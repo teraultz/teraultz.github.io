@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Email Address&colon; teraultz@gmail.com
+subtitle: Game Developer & Designer
 
 profile:
   align: right
