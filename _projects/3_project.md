@@ -21,11 +21,21 @@ related_publications: false
 
 ### Summary
 
-**Type:** University Project<br>
-**Status:** Completed<br>
-**My Role:** Game Developer & Designer<br>
-**Time Frame:** 4 Months<br>
-<a href="https://zephyrbyte.itch.io/rocky-raccoon-cybersecurity-detective" target="_blank"><b>Play on Itch.io</b></a>
+<div class="row align-items-center mb-4">
+  <div class="col-sm-5 mt-3 mt-md-0">
+    {% include figure.liquid loading="eager" path="assets/img/rockythumbnail.jpg" title="Rocky Raccoon: Cybersecurity Detective" class="img-fluid rounded z-depth-1" %}
+  </div>
+  <div class="col-sm-7 mt-3 mt-md-0">
+    <h3>Summary</h3>
+    <p>
+      <b>Type:</b> University Project<br>
+      <b>Status:</b> Completed<br>
+      <b>My Role:</b> Game Developer &amp; Designer<br>
+      <b>Time Frame:</b> 4 Months<br>
+      <a href="https://zephyrbyte.itch.io/rocky-raccoon-cybersecurity-detective" target="_blank" rel="noopener noreferrer"><b>Play on Itch.io</b></a>
+    </p>
+  </div>
+</div>
 
 ## Overview
 
