@@ -2,7 +2,7 @@
 layout: page
 title: "Rocky Raccoon: Cybersecurity Detective"
 description: University Project
-img: assets/img/rockythumbnail.jpg
+img: assets/img/rockythumbnail.png
 importance: 1
 category: School Projects
 related_publications: false
@@ -23,7 +23,7 @@ related_publications: false
 
 <div class="row align-items-center mb-4">
   <div class="col-sm-5 mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/rockythumbnail.jpg" title="Rocky Raccoon: Cybersecurity Detective" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid loading="eager" path="assets/img/rockythumbnail.png" title="Rocky Raccoon: Cybersecurity Detective" class="img-fluid rounded z-depth-1" %}
   </div>
   <div class="col-sm-7 mt-3 mt-md-0">
     <h3>Summary</h3>
