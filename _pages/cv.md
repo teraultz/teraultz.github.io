@@ -5,7 +5,7 @@ title: Resume
 nav: true
 nav_order: 5
 cv_pdf: /assets/pdf/Resume.pdf
-description: You can download my resume below.
+description: 
 ---
 
 <div class="cv-pdf-preview mb-4">
