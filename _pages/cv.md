@@ -1,11 +1,11 @@
 ---
 layout: page
 permalink: /cv/
-title: CV
+title: Resume
 nav: true
 nav_order: 5
-cv_pdf: /assets/pdf/example_pdf.pdf
-description: You can download my CV below.
+cv_pdf: /assets/pdf/Resume.pdf
+description: You can download my resume below.
 ---
 
 <div class="cv-pdf-preview mb-4">
